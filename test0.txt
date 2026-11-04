@@ -1,0 +1,9 @@
+whoami                  # should print: dev
+pwd                     # should print: /work
+cat /etc/os-release     # should mention Ubuntu 24.04
+g++ --version
+git --version
+sudo echo sudo works
+ls                      # should show your repo files (the volume mount)
+touch test.txt && ls -l test.txt && rm test.txt   # owner should be dev
+exit
