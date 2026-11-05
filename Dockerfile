@@ -57,7 +57,16 @@ RUN pip install --no-cache-dir --upgrade pip && \
         matplotlib \
         jupyter \
         notebook
+#
+# Rust via rustup, installed for the dev user into /home/dev/.cargo
+RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | \
+    sh -s -- -y --profile minimal \
+        --component rustfmt \
+        --component clippy \
+        --component rust-src \
+        --component rust-analyzer
 
+ENV PATH="/home/dev/.cargo/bin:${PATH}"
 WORKDIR /work
 
 ENTRYPOINT ["/usr/local/bin/docker-entrypoint.sh"]
