@@ -1,5 +1,6 @@
 #!/bin/sh
 
-docker run --rm -it -v "$(pwd)":/work girnar/devenv
-
-
+docker run --rm -it \
+  -p 8888:8888 \
+  -v "$(pwd)":/work \
+  girnar/devenv
