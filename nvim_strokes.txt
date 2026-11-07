@@ -1,0 +1,54 @@
+To make a new folder do 
+space + e (to open the file tree)
+a 
+and then type the name with a backslash 
+like "~/foldera/folderb/example_folder/"
+to make a new file just dont use the backslash 
+
+space e - open and close file tree 
+H - show hidden files 
+space u C - modify current aesthetics i.e. color scheme
+
+// PRACTICE TEXT // 
+
+the quick brown fox jumps over the lazy dog
+the quick brown fox jumps over the lazy dog
+the quick brown fox jumps over the lazy dog
+
+space : w - save file 
+u - undo 
+ctrl r - redo
+i - start editing at the beginning of the coursor
+a - start editing after the coursor 
+r - replace a single character 
+esc - go to visual mode 
+space w - window mode
+
+O - start a new line above the cursor line
+o - start a new line below the cursor line
+
+v - select 
+y - yank 
+p - paste after cursor line 
+
+0 - jump to beginning of line
+$ - jump to end of line 
+3j - jump down 3 lines 
+3k - jump up 3 lines 
+gg - jump to top of page
+G - jump to bottom of page
+
+% - jump between matching parentheses
+({[the quick brown fox jumps over the lazy dog
+the quick brown fox jumps over the lazy dog
+the quick brown fox jumps over the lazy dog]})
+
+za - open or close a specific fold (a funciton or smthing)
+
+
+dd - delete line 
+
+H - switch to buffer left 
+L - switch to buffer right
+
+backspace/delete in the treesitter goes into the parent directory level, while . goes into the child directory level. 
